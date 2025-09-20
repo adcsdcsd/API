@@ -1,0 +1,6 @@
+@royal_HostAddress = http://localhost:5296
+
+GET {{royal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
